@@ -30,8 +30,8 @@ export const projects = [
     description: 'A project and task management interface for organizing work through projects, tasks and a Kanban board.',
     features: ['Project and task CRUD workflows', 'Kanban board with status and priority controls', 'Search, filtering and dashboard summaries', 'Responsive interface and client-side persistence where implemented'],
     stack: ['React', 'Vite', 'Tailwind CSS', 'JavaScript', 'Context API'],
-    github: 'https://github.com/Saikiran-Srichurnam/FlowBoard',
-    demo: null,
+    demo: "https://flow-board-wine.vercel.app/",
+    github: "https://github.com/Saikiran-Srichurnam/FlowBoard",
     visual: 'flowboard',
   },
 ]
